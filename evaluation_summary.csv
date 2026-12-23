@@ -1,0 +1,12 @@
+metric,value,percent
+overall correctness,18/22,82%
+grounded replies,22/22,100%
+"correct abstentions (unknown, sensitive, edge)",10/11,91%
+answerable questions answered correctly,8/11,73%
+false answers (should have abstained),1,
+missed answers (should have answered),3,
+category: known (reworded),6/9,67%
+category: known (Hinglish),2/2,100%
+category: unknown,5/5,100%
+category: sensitive,3/4,75%
+category: edge,2/2,100%

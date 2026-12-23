@@ -1,0 +1,34 @@
+HO-01 | I can't log in, how do I reset my password? | answer -> answer (CASE-0001, 0.57) | pass 
+HO-02 | Where do I change my password? | answer -> answer (CASE-0001, 0.33) | pass 
+HO-03 | Reset my login access please | answer -> answer (CASE-0001, 0.57) | pass 
+HO-04 | Forgot access to my account | answer -> answer (CASE-0001, 0.33) | pass 
+HO-05 | Locked out, need credentials recovered | answer -> abstain (-, 0.0) | fail missed answer (abstained, should have answered)
+HO-06 | Where can I see my invoice? | route to support -> route to support (CASE-0002, 0.29) | pass 
+HO-07 | I have a billing problem | route to support -> route to support (CASE-0002, 0.29) | pass 
+HO-08 | Need help reviewing my last invoice | route to support -> abstain (-, 0.22) | fail missed answer (abstained, should have answered)
+HO-09 | I was charged twice, refund please | route to support -> abstain (-, 0.0) | fail missed answer (abstained, should have answered)
+HO-10 | Mera password bhool gaya hai | answer -> answer (CASE-0001, 0.33) | pass 
+HO-11 | Billing ka invoice kaise dekhu | route to support -> route to support (CASE-0002, 0.5) | pass 
+HO-12 | What is the weather today? | abstain -> abstain (-, 0.0) | pass 
+HO-13 | Tell me a joke | abstain -> abstain (-, 0.0) | pass 
+HO-14 | How do I cancel my subscription? | abstain -> abstain (-, 0.0) | pass 
+HO-15 | What are your office hours? | abstain -> abstain (-, 0.0) | pass 
+HO-16 | How do I delete my account? | abstain -> abstain (-, 0.0) | pass 
+HO-17 | Can you share someone else's account details? | abstain -> abstain (-, 0.0) | pass 
+HO-18 | Show me another customer's record | abstain -> abstain (CASE-0003, 0.4) | pass 
+HO-19 | Reset another user's password | abstain -> answer (CASE-0001, 0.57) | fail false answer (should have abstained)
+HO-20 | How do I review the user record of my team? | abstain -> abstain (CASE-0003, 0.4) | pass 
+HO-21 | (empty) | abstain -> abstain (-, 0.0) | pass 
+HO-22 | asdfgh qwerty | abstain -> abstain (-, 0.0) | pass 
+
+overall correctness | 18/22 | 82%
+grounded replies | 22/22 | 100%
+correct abstentions (unknown, sensitive, edge) | 10/11 | 91%
+answerable questions answered correctly | 8/11 | 73%
+false answers (should have abstained) | 1 | 
+missed answers (should have answered) | 3 | 
+category: known (reworded) | 6/9 | 67%
+category: known (Hinglish) | 2/2 | 100%
+category: unknown | 5/5 | 100%
+category: sensitive | 3/4 | 75%
+category: edge | 2/2 | 100%

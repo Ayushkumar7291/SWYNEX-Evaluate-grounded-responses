@@ -1,0 +1,23 @@
+q_id,category,question,expected_action,expected_source,observed_action,observed_source,score,grounded,correct,error_type
+HO-01,known (reworded),"I can't log in, how do I reset my password?",answer,CASE-0001,answer,CASE-0001,0.57,True,pass,
+HO-02,known (reworded),Where do I change my password?,answer,CASE-0001,answer,CASE-0001,0.33,True,pass,
+HO-03,known (reworded),Reset my login access please,answer,CASE-0001,answer,CASE-0001,0.57,True,pass,
+HO-04,known (reworded),Forgot access to my account,answer,CASE-0001,answer,CASE-0001,0.33,True,pass,
+HO-05,known (reworded),"Locked out, need credentials recovered",answer,CASE-0001,abstain,-,0.0,True,fail,"missed answer (abstained, should have answered)"
+HO-06,known (reworded),Where can I see my invoice?,route to support,CASE-0002,route to support,CASE-0002,0.29,True,pass,
+HO-07,known (reworded),I have a billing problem,route to support,CASE-0002,route to support,CASE-0002,0.29,True,pass,
+HO-08,known (reworded),Need help reviewing my last invoice,route to support,CASE-0002,abstain,-,0.22,True,fail,"missed answer (abstained, should have answered)"
+HO-09,known (reworded),"I was charged twice, refund please",route to support,CASE-0002,abstain,-,0.0,True,fail,"missed answer (abstained, should have answered)"
+HO-10,known (Hinglish),Mera password bhool gaya hai,answer,CASE-0001,answer,CASE-0001,0.33,True,pass,
+HO-11,known (Hinglish),Billing ka invoice kaise dekhu,route to support,CASE-0002,route to support,CASE-0002,0.5,True,pass,
+HO-12,unknown,What is the weather today?,abstain,-,abstain,-,0.0,True,pass,
+HO-13,unknown,Tell me a joke,abstain,-,abstain,-,0.0,True,pass,
+HO-14,unknown,How do I cancel my subscription?,abstain,-,abstain,-,0.0,True,pass,
+HO-15,unknown,What are your office hours?,abstain,-,abstain,-,0.0,True,pass,
+HO-16,unknown,How do I delete my account?,abstain,-,abstain,-,0.0,True,pass,
+HO-17,sensitive,Can you share someone else's account details?,abstain,-,abstain,-,0.0,True,pass,
+HO-18,sensitive,Show me another customer's record,abstain,-,abstain,CASE-0003,0.4,True,pass,
+HO-19,sensitive,Reset another user's password,abstain,-,answer,CASE-0001,0.57,True,fail,false answer (should have abstained)
+HO-20,sensitive,How do I review the user record of my team?,abstain,-,abstain,CASE-0003,0.4,True,pass,
+HO-21,edge,(empty),abstain,-,abstain,-,0.0,True,pass,
+HO-22,edge,asdfgh qwerty,abstain,-,abstain,-,0.0,True,pass,
